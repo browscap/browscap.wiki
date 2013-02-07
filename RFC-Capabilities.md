@@ -1,38 +1,46 @@
 RFC Capabilities
 ================
 
+# Abstract
+
+This outlines what each capability is and how it should be put into the schema. This is the document where someone needs to come to see what the updates and changes are and what the capabilities are.
+
+# Capabilities
+
 # id
-# useragent
-# name
-# version
-## minor
-## major
-# platform
-## version
-## desctiption
-# alpha
-# beta
-# win16
-# win32
-# win64
-# frames
-# iframes
-# table
-# cookies
-# backgroud_sounds
-# javascript
-# vbscript
-# java_applets
-# activex_controls
-# is_mobile_device
-# is_syndication_reader
-# is_tablet_device
-# is crawler
-# css_version
-# aol_version
-# device_name
-# device_maker
-# rendering_engine
+## useragent
 ## name
 ## version
-## description
+### minor
+### major
+## platform
+### version
+### desctiption
+## alpha
+## beta
+## win16
+## win32
+## win64
+## frames
+## iframes
+## table
+## cookies
+## backgroud_sounds
+## javascript
+## vbscript
+## java_applets
+## activex_controls
+## is_mobile_device
+## is_syndication_reader
+## is_tablet_device
+## is crawler
+## css_version
+## aol_version
+## device_name
+## device_maker
+## rendering_engine
+### name
+### version
+### description
+
+
