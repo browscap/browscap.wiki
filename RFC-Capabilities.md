@@ -8,7 +8,13 @@ This outlines what each capability is and how it should be put into the schema. 
 # Capabilities
 
 # id
+
+Unique for each browser.
+
 ## useragent
+
+Useragent string that the browser sends in the HTTP headers.
+
 ## name
 ## version
 ### minor
