@@ -16,6 +16,9 @@ Unique for each browser.
 Useragent string that the browser sends in the HTTP headers.
 
 ## name
+
+The name of the browser, if it is chrome, safari, ie, etc. Not the actually useragent string.
+
 ## version
 ### minor
 ### major
