@@ -1,1 +1,7 @@
-Welcome to the browscap wiki!
+Browscap Wiki
+=============
+
+# RFC List
+
+* [[RFC-Schema]]
+* [[RFC-Capabilities]]
