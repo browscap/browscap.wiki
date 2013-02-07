@@ -1,5 +1,5 @@
-Browscap Wiki
-=============
+Home
+====
 
 # RFC List
 
