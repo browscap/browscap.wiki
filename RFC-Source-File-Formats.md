@@ -38,7 +38,7 @@ browscap
       +-- browscap
 ```
 
-# devices.json
+## devices.json
 
 ```json
 {
@@ -69,7 +69,7 @@ browscap
 }
 ```
 
-# platforms.json
+## platforms.json
 
 ```json
 {
@@ -100,7 +100,7 @@ browscap
 }
 ```
 
-# rendering-engines.json
+## rendering-engines.json
 
 
 ```json
@@ -122,11 +122,24 @@ browscap
 }
 ```
 
-# user-agent.json
+## user-agent.json
+
+```json
+{
+  "name": "Default Properties",
+  "properties": {
+    "frames": false,
+    "iframes": false,
+    "javascript": false,
+    ...
+  }
+}
+```
 
 ```json
 {
   "name": "Chrome 27.0",
+  "parent": "Default Properties",
   "properties": {
     "frames": true,
     "iframes": true,
@@ -156,3 +169,12 @@ browscap
   ]
 }
 ```
+
+# Processing
+
+* `$ bin/browscap build`
+** Parse supplementary .json (devices/platforms/rendering engines)
+** Grep `user-agents` directory for all files
+*** Each UA can inherit from a "parent" (which will refer to the "name" field of the parent)
+*** All UAs would therefore need to be loaded before we can create the tree
+**** Use gathered data to generate "the files" in format specified in [[RFC-GeneratedFileFormats]]
