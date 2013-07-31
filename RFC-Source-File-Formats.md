@@ -173,8 +173,8 @@ browscap
 # Processing
 
 * `$ bin/browscap build`
-** Parse supplementary .json (devices/platforms/rendering engines)
-** Grep `user-agents` directory for all files
-*** Each UA can inherit from a "parent" (which will refer to the "name" field of the parent)
-*** All UAs would therefore need to be loaded before we can create the tree
-**** Use gathered data to generate "the files" in format specified in [[RFC-GeneratedFileFormats]]
+* Parse supplementary .json (devices/platforms/rendering engines)
+* Grep `user-agents` directory for all files
+* Each UA can inherit from a "parent" (which will refer to the "name" field of the parent)
+* All UAs would therefore need to be loaded before we can create the tree
+* Use gathered data to generate "the files" in format specified in [[RFC-GeneratedFileFormats]]
