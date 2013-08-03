@@ -97,13 +97,13 @@ browscap
       "platformId": 3,
       "name": "Win7",
       "maker": "Windows 7",
-      "match": "Windows NT 6.4"
+      "match": "Windows 7*"
     },
     {
       "platformId": 4,
       "name": "Win8",
       "maker": "Windows 8",
-      "match": "Windows NT 6.5
+      "match": "Windows 8*",
     },
     ...
   ]
