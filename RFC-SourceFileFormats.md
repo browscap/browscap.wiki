@@ -114,7 +114,7 @@ browscap
 ```json
 {
   "comment": "Registry of rendering engines",
-  "platforms": [
+  "renderingEngines": [
     {
       "renderingEngineId": 1,
       "name": "Trident",
