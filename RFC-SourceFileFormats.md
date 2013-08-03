@@ -91,17 +91,19 @@ browscap
       "platformId": 2,
       "name": "Linux",
       "maker": "",
-      "matches": "*Linux i686*"
+      "match": "*Linux i686*"
     },
     {
       "platformId": 3,
       "name": "Win7",
-      "maker": "Windows 7"
+      "maker": "Windows 7",
+      "match": "Windows NT 6.4"
     },
     {
       "platformId": 4,
       "name": "Win8",
-      "maker": "Windows 8"
+      "maker": "Windows 8",
+      "match": "Windows NT 6.5
     },
     ...
   ]
