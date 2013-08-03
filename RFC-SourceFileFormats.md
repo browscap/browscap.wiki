@@ -1,5 +1,11 @@
 I propose making source file formats in JSON. It's really easy, readable, parsable etc. which should make contribution easy.
 
+# Important Notice
+
+This proposal is for the format of the **SOURCE** files, **NOT** the "generated" files that are used by libraries such as *browscap.dll* and PHP's *get_browscap()* method. The generated files are, at present, going to remain exactly the same format to maintain backwards compatibility.
+
+The intention of changing the **SOURCE** files is to make it easier for everyone to contribute (by way of pull requests) to the future of the project. If the format below is well documented and clear, it will make it easy for anyone to contribute to the project.
+
 # Folder Structure
 
 This tree shows a proposed folder structure.
@@ -19,17 +25,15 @@ browscap
  |    +-- user-agents
  |         |-- google
  |         |    |-- chrome
- |         |    |    |-- chrome-28.json
- |         |    |    |-- chrome-27.json
- |         |    |    |-- chrome-26.json
- |         |    |    +-- chrome-25.json (...)
+ |         |    |    |-- chrome-a.json
+ |         |    |    |-- chrome-b.json (...)
  |         |    +-- google-bots
  |         |         |-- google-image-bot.json
  |         |         +-- google-bot.json
  |         |-- microsoft
  |         |    |-- ie
- |         |    |    |-- ie10.json
- |         |    |    +-- ie9.json (...)
+ |         |    |    |-- ie-a.json
+ |         |    |    +-- ie-b.json (...)
  |         |    +-- bing-bot
  |         |         +-- bing-bot.json
  |         |-- misc.json
@@ -47,12 +51,14 @@ browscap
     {
       "deviceId": 1,
       "name": "iPhone",
-      "maker": "Apple"
+      "maker": "Apple",
+      "match": "iPhone *"
     },
     {
       "deviceId": 2,
       "name": "iPad",
-      "maker": "Apple"
+      "maker": "Apple",
+      "match": "iPad *"
     },
     {
       "deviceId": 3,
@@ -62,7 +68,8 @@ browscap
     {
       "deviceId": 3,
       "name": "Playstation",
-      "maker": "Sony"
+      "maker": "Sony",
+      "match": "Playstation"
     },
     ...
   ]
@@ -83,7 +90,8 @@ browscap
     {
       "platformId": 2,
       "name": "Linux",
-      "maker": ""
+      "maker": "",
+      "matches": "*Linux i686*"
     },
     {
       "platformId": 3,
@@ -115,7 +123,8 @@ browscap
     {
       "renderingEngineId": 2,
       "name": "WebKit",
-      "maker": "For Google Chrome, iOS (including both mobile Safari, WebViews within third-party apps, and web clips), Safari, Arora, Midori, OmniWeb, Shiira, iCab since version 4, Web, SRWare Iron, Rekonq, and in Maxthon 3."
+      "maker": "For Google Chrome, iOS (including both mobile Safari, WebViews within third-party apps, and web clips), Safari, Arora, Midori, OmniWeb, Shiira, iCab since version 4, Web, SRWare Iron, Rekonq, and in Maxthon 3.",
+      "matches": "AppleWebKit/*",
     },
     ...
   ]
@@ -138,37 +147,34 @@ browscap
 
 ```json
 {
-  "name": "Chrome 27.0",
+  "name": "Chrome",
   "parent": "Default Properties",
+  "match": "Mozilla/5.0 (#PLATFORM#) #RENDERER# (KHTML, like Gecko)*Chrome/#VERSION# Safari/*",
+  "versions": ["24.*", "25.*", "26.*", "27.*"],
+  "renderingEngines": [2],
+  "platforms": [2,3,4],
+  "devices": [3],
   "properties": {
     "frames": true,
     "iframes": true,
     "javascript": true,
     ...
-  },
-  "children": [
-    {
-      "match": "Mozilla/5.0 (*Linux i686*) AppleWebKit/* (KHTML, like Gecko)*Chrome/27.*Safari/*",
-      "properties": {
-        "platformId": 2,
-      }
-    },
-    {
-      "match": "Mozilla/5.0 (*Windows NT 6.1*) AppleWebKit/* (KHTML, like Gecko)*Chrome/27.*Safari/*",
-      "properties": {
-        "platformId": 3,
-      }
-    },
-    {
-      "match": "Mozilla/5.0 (*Windows NT 6.2*) AppleWebKit/* (KHTML, like Gecko)*Chrome/27.*Safari/*",
-      "properties": {
-        "platformId": 8,
-      }
-    }
-    
-  ]
+  }
 }
 ```
+
+# User Agent File Format Description
+
+In the source files, the match strings give a little flexibility, but because of the restrictions that we must generate backwards-compatible strings in the INI files ("the files"), we still cannot use such dynamic match methods such as [PCRE](http://en.wikipedia.org/wiki/Perl_Compatible_Regular_Expressions). The following descriptions about each type of match:
+
+* `#PLATFORM#` must have a corresponding `platforms` property that indicates the available matches. An individual match will be generated in the INI files for each platform. The platform IDs must match those defined in `platforms.json`.
+* `#VERSION#` must have corresponding `versions` property that indicates available versions. An individual *GROUP* of matches will be generated for each version (so a match for Chrome 28.0 for example, and then a platform for each version of Chrome 28.0)
+* `#DEVICE#` if specified, dynamic device matching will be performed. If the UA pertains only to a single device (e.g. "PC") then you may specify a single `device`
+* `#RENDERER#` must have corresponding `renderingEngines` property. Usually only one would apply to each UA, but it is done in the same way as the other matches for consistency and potential future expansion
+* `*` - should be interpreted the same as the Regular Expression `.*`
+* `?` - should be interpreted the same as the Regular Expression `.`
+
+All the `#SOMETHING#` matches work in the same way. They match something in the `match` property, and have corresponding foreign matches - i.e. they refer to other files, and they should be an array of "foreign keys" (if you understand [RDBMS](http://en.wikipedia.org/wiki/Relational_database_management_system), it is intended to work the same way). The only exception is `#VERSION#` which should be specified within the JSON array.
 
 # Processing
 
