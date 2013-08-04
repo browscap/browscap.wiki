@@ -1,5 +1,11 @@
 I propose making source file formats in JSON. It's really easy, readable, parsable etc. which should make contribution easy.
 
+# Working Prototype
+
+A working prototype of this new proposed system can be seen on my fork of the browscap repository.
+
+https://github.com/asgrim/browscap
+
 # Important Notice
 
 This proposal is for the format of the **SOURCE** files, **NOT** the "generated" files that are used by libraries such as *browscap.dll* and PHP's *get_browscap()* method. The generated files are, at present, going to remain exactly the same format to maintain backwards compatibility.
