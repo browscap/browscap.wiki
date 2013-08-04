@@ -2,7 +2,7 @@ I propose making source file formats in JSON. It's really easy, readable, parsab
 
 # Working Prototype
 
-A working prototype of this new proposed system can be seen on my fork of the browscap repository.
+A working prototype of this new proposed system can be seen on my fork of the browscap repository, on the **new-json-format** branch.
 
 https://github.com/asgrim/browscap
 
