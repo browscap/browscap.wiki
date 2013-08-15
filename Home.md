@@ -6,19 +6,16 @@ Browscap.ini is, as the filename might indicate, a browser capabilities database
 
 The combination of functions built into web scripting languages like [PHP](http://www.php.net/) and [ASP](http://en.wikipedia.org/wiki/Active_Server_Pages), plus the browscap.ini itself provides a way to more easily customize content for a specific visitor's web browser. Not everyone uses the same browser, and not all browsers behave the same way, but by using this combination you can create web pages that adapt to the default capabilities of most web browsers.
 
-# History
-
-[[History]]
-
 # The Future!
 
 The Browser Capabilities Project is currently undergoing a complete ground-up rewrite from it's humble VB6 application beginnings into a new PHP project which is being done completely openly on GitHub.
 
 At the moment, a prototype of the new tool is being written over on the [asgrim/browscap](https://github.com/asgrim/browscap) repository, and contributions are more than welcome.
 
-# Active Maintainers
+# Information
 
 [[Maintainers]]
+[[History]]
 
 # Browscap Tool Commands
 
