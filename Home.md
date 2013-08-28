@@ -21,6 +21,7 @@ At the moment, a prototype of the new tool is being written over on the [asgrim/
 
 * [[Build Command]] - used to build the various generated files
 * [[Diff Command]] - compare two INI files, regardless of order or format
+* [[Import Command]] - import a `full_asp_browscap.ini` into the JSON schema
 
 ## RFC List
 
