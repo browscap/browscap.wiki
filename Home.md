@@ -24,7 +24,7 @@ At the moment, a prototype of the new tool is being written over on the [asgrim/
 
 ## RFC List
 
-* [[RFC-SourceFileFormats]]
+* [[Proposal: JSON Source File Schema]]
 * [[RFC-GeneratedFileFormats]]
 * [[RFC-Schema]]
 * [[RFC-Capabilities]]
