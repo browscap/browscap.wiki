@@ -10,7 +10,7 @@ https://github.com/asgrim/browscap
 
 ## Current Status of Prototype
 
-Working on the "import" command to import a basic browscap.ini - I am using [this INI](https://gist.github.com/asgrim/6371434) to test initially.
+Working on the [[Import Command]] to import a basic browscap.ini - I am using [this INI](https://gist.github.com/asgrim/6371434) to test initially.
 
 Both the `ImportCommand` and the `BrowscapIniGenerator` classes need a lot of work at the moment.
 
