@@ -1,8 +1,10 @@
 I propose making source file formats in JSON. It's really easy, readable, parsable etc. which should make contribution easy.
 
-# Working Prototype
+**Update 2013-08-28: This proposed schema _may not work_. On further investigation and development on my prototype the INI files have a lot more intricacies than I thought there was initially. This is definitely not a straightforward job, so the information below should be used with caution.**
 
-A working prototype of this new proposed system can be seen on my fork of the browscap repository, on the **new-json-format** branch.
+# Prototype
+
+A prototype of this new proposed system can be seen on my fork of the browscap repository, on the **new-json-format** branch.
 
 https://github.com/asgrim/browscap
 
