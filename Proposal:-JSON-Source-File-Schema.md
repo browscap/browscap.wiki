@@ -8,6 +8,29 @@ A prototype of this new proposed system can be seen on my fork of the browscap r
 
 https://github.com/asgrim/browscap
 
+## Current Status of Prototype
+
+Working on the "import" command to import a basic browscap.ini - I am using [this INI](https://gist.github.com/asgrim/6371434) to test initially.
+
+Both the `ImportCommand` and the `BrowscapIniGenerator` classes need a lot of work at the moment.
+
+To test, I do this:
+
+```bash
+$ bin/browscap -v import build/chrome26.ini
+$ bin/browscap build
+$ bin/browscap diff build/browscap.ini build/chrome26.ini
+```
+
+The idea of course is to make the code work so that the output `browscap.ini` matches the source `chrome26.ini`. Once this works with my test INI,  the next steps would be something like:
+
+* Work on a more complete browscap.ini - more UAs and stuff
+* Repeat in increasingly larger stages until the `full_asp_browscap.ini` can be imported into the JSON schema, and exported, producing the same contents in the INI file
+* Write code to output the various different formats (e.g. lite, php, standard etc.) - check they all match
+* Testing can be done with current live files (i.e. `bin/browscap import full_asp_browscap.ini`) and comparing against the variations
+* At this point, we are more or less ready to "go live" with the new generator
+* After that, we can examine the source files and see if we can perform any simplifications (for example instead of having a file for each version of Chrome, just have one file with a #VERSION# tag as described below)
+
 # Important Notice
 
 This proposal is for the format of the **SOURCE** files, **NOT** the "generated" files that are used by libraries such as *browscap.dll* and PHP's *get_browscap()* method. The generated files are, at present, going to remain exactly the same format to maintain backwards compatibility.
