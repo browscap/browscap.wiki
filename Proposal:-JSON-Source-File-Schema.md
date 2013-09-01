@@ -18,7 +18,7 @@ The intention is to use a similar plan as before, but this new schema allows the
 
 So far the schema looks like:
 
-*UA division file:* 
+*UA division file (with platform and version interpolation):* 
 
 ```json
 {
@@ -35,6 +35,38 @@ So far the schema looks like:
       "children": {
         "match": "MyUAString/* (#PLATFORM#) Foo/* Bar/* Chrome/#MAJORVER#.*",
         "platforms": [ /* array of platform IDs */ ]
+      }
+    }
+  ]
+}
+```
+
+*Standard UA file (no platform or version interpolation):*
+
+```json
+{
+  "division": "Ask",
+  "sortIndex": 10,
+  "userAgents": [
+    {
+      "userAgent": "Ask",
+      "properties": {
+        "Parent": "DefaultProperties",
+        /* other properties ... */
+      }
+    },
+    {
+      "userAgent": "Mozilla\/?.0 (compatible; Ask Jeeves\/Teoma*)",
+      "properties": {
+        "Parent": "Ask",
+        "Browser": "Teoma"
+      }
+    },
+    {
+      "userAgent": "Mozilla\/2.0 (compatible; Ask Jeeves)",
+      "properties": {
+        "Parent": "Ask",
+        "Browser": "AskJeeves"
       }
     }
   ]
