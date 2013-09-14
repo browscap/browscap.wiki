@@ -1,6 +1,11 @@
 I propose making source file formats in JSON. It's really easy, readable, parsable etc. which should make contribution easy.
 
-**Update 2013-09-01: Added version interpolation**
+# Changelog
+
+* **Update 2013-09-01: Added version interpolation**
+* Update 2013-08-31: No new schema fully defined yet - still WIP**
+* Update 2013-08-29: I have removed previous schema information as I've done away with it. I'm working on a new schema version, updates to go here soon :)
+* Update 2013-08-28: This proposed schema _may not work_. On further investigation and development on my prototype the INI files have a lot more intricacies than I thought there was initially. This is definitely not a straightforward job, so the information below should be used with caution.
 
 # Prototype
 
