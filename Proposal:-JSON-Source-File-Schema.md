@@ -2,7 +2,7 @@ I propose making source file formats in JSON. It's really easy, readable, parsab
 
 # Changelog
 
-* **Update 2013-09-21: Added IEMobile10 user agent and tidied up other IEMobile UAs a little. Creating PR #*
+* **Update 2013-09-21: Added IEMobile10 user agent and tidied up other IEMobile UAs a little. Creating PR #10**
 * Update 2013-09-16: Work on generating full INI files files, refactored to prepare for generating other formats (XML/CSV)
 * Update 2013-09-01: Added version interpolation
 * Update 2013-08-31: No new schema fully defined yet - still WIP**
