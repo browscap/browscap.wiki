@@ -43,13 +43,50 @@ The sort index is a "global" sort index which allows overall ordering of the Bro
 
 #### Version interpolation
 
-Version interpolation is a way of re-using the same User Agent definition for multiple versions that have the same match strings, just with different versions.
+Version interpolation is a way of re-using the same User Agent definition for multiple versions that have the same match strings, just with different versions. You can use the `#MAJORVER#` and `#MINORVER#` tags Using version interpolation will output a separate **division** for each version specified, e.g.:
 
-**TODO: Complete this documentation**
+```json
+{
+  "division": "Division Name #MAJORVER#.#MINORVER#",
+  "versions": ["1.0", "1.5"],
+  "sortIndex": 1120,
+  "userAgents": [
+    {
+      "userAgent": "UserAgent\/#MAJORVER#.#MINORVER#.*",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Version": "#MAJORVER#.#MINORVER#",
+        "MajorVer": "#MAJORVER#",
+        "MinorVer": "#MINORVER#"
+      }
+    }
+  ]
+}
+```
+
+This version specification would render as two divisions:
+
+```ini
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Division Name 1.0
+
+[UserAgent/1.0.*]
+Parent="DefaultProperties"
+Version="1.0"
+MajorVer="1"
+MinorVer="0"
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Division Name 1.5
+
+[UserAgent/1.5.*]
+Parent="DefaultProperties"
+Version="1.5"
+MajorVer="1"
+MinorVer="5"
+```
 
 ### User Agent objects
 
-Each user agent object can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties:
+Each user agent object (contained in the `userAgents` array described above) can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties:
 
 ```json
 {
@@ -67,7 +104,7 @@ Each user agent object can be a very simple object consisting of a user agent ma
 
 ### Platform interpolation
 
-This allows you to easily specify that a browser appears on many platforms easily. This is done by adding a `children` definition, with a match and `platforms` array, e.g.:
+This allows you to easily specify that a browser appears on many platforms easily. This is done by adding a `children` definition, with a match with a `#PLATFORM#` tag and a `platforms` array, e.g.:
 
 ```json
 {
@@ -87,7 +124,9 @@ This allows you to easily specify that a browser appears on many platforms easil
 }
 ```
 
-This user agent will now render *four* times, each with a different platform specification. Version interpolation can also be used in the `children.match` string.
+This user agent will now render *four* times, each with a different platform specification. Version interpolation can also be used in the `children.match` string by using the `#MAJORVER#` and `#MINORVER#` tags.
+
+Platforms can be found in the [Resource: Platforms Database] file.
 
 ## Schema Reference
 
@@ -108,6 +147,12 @@ This user agent will now render *four* times, each with a different platform spe
 
 * **match**: User Agent match
 * **platforms**: Enables platform interpolation for the specified platforms
+
+### Tags reference
+
+* **#MAJORVER#**: the major version number
+* **#MINORVER#**: the minor version number
+* **#PLATFORM#**: the platform UA match string
 
 ### Properties reference
 
