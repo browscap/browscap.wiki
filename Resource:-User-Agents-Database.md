@@ -1,3 +1,5 @@
+
+
 The user agents database is located in the **resources/user-agents** folder in the main repository. The folder is split up into sections depending on the type of user agent:
 
 * **resources/user-agents/apps** - contains UAs for native mobile apps, embedded apps and so on
