@@ -81,7 +81,7 @@ This allows you to easily specify that a browser appears on many platforms easil
     "Tables": "true"
   },
   "children": {
-    "match": "Foo\/1.* Bar\/10. (#PLATFORM#)*,
+    "match": "Foo\/1.* Bar\/10. (#PLATFORM#)",
     "platforms": ["Win8_32", "Win8_64", "Android_4_1", "WinPhone8"]
   }
 }
