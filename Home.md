@@ -16,6 +16,7 @@ At the moment, a prototype of the new tool is being written over on the [asgrim/
 
 * [[Maintainers]]
 * [[History]]
+* [[JSON Resource Files]]
 
 ## Browscap Tool Commands
 
