@@ -10,7 +10,7 @@ The combination of functions built into web scripting languages like [PHP](http:
 
 The Browser Capabilities Project is currently undergoing a complete ground-up rewrite from it's humble VB6 application beginnings into a new PHP project which is being done completely openly on GitHub.
 
-At the moment, a proposal of the new tool has been submitted as [Pull Request #10](https://github.com/browscap/browscap/pulls/10), and feedback is more than welcome.
+At the moment, a proposal of the new tool has been submitted as [Pull Request #10](https://github.com/browscap/browscap/pull/10), and feedback is more than welcome.
 
 ## Information
 
