@@ -1,5 +1,4 @@
 
-
 The user agents database is located in the **resources/user-agents** folder in the main repository. The folder is split up into sections depending on the type of user agent:
 
 * **resources/user-agents/apps** - contains UAs for native mobile apps, embedded apps and so on
@@ -43,9 +42,9 @@ The UA file for this would look like:
 
 The sort index is a "global" sort index which allows overall ordering of the Browscap INI files. The `userAgents` property should contain an array of "User Agent objects" (see reference below).
 
-#### Version interpolation
+#### Version Expansion
 
-Version interpolation is a way of re-using the same User Agent definition for multiple versions that have the same match strings, just with different versions. You can use the `#MAJORVER#` and `#MINORVER#` tags Using version interpolation will output a separate **division** for each version specified, e.g.:
+Version expansion is a way of re-using the same User Agent definition for multiple versions that have the same match strings, just with different versions. You can use the `#MAJORVER#` and `#MINORVER#` tags Using version expansion will output a separate **division** for each version specified, e.g.:
 
 ```json
 {
@@ -104,7 +103,7 @@ Each user agent object (contained in the `userAgents` array described above) can
 }
 ```
 
-### Platform interpolation
+### Platform Expansion
 
 This allows you to easily specify that a browser appears on many platforms easily. This is done by adding a `children` definition, with a match with a `#PLATFORM#` tag and a `platforms` array, e.g.:
 
@@ -126,7 +125,7 @@ This allows you to easily specify that a browser appears on many platforms easil
 }
 ```
 
-This user agent will now render *four* times, each with a different platform specification. Version interpolation can also be used in the `children.match` string by using the `#MAJORVER#` and `#MINORVER#` tags.
+This user agent will now render *four* times, each with a different platform specification. Version expansion can also be used in the `children.match` string by using the `#MAJORVER#` and `#MINORVER#` tags.
 
 Platforms can be found in the [Resource: Platforms Database] file.
 
@@ -135,7 +134,7 @@ Platforms can be found in the [Resource: Platforms Database] file.
 ### Division object reference
 
 * **division**: Name of the division (output as an INI comment)
-* **versions**: Enable version interpolation for the specified versions
+* **versions**: Enable version expansion for the specified versions
 * **sortIndex**: Global sort index
 * **userAgents**: Array of user agents
 
@@ -148,7 +147,7 @@ Platforms can be found in the [Resource: Platforms Database] file.
 ### Children object reference
 
 * **match**: User Agent match
-* **platforms**: Enables platform interpolation for the specified platforms
+* **platforms**: Enables platform expansion for the specified platforms
 
 ### Tags reference
 
