@@ -23,10 +23,3 @@ At the moment, a proposal of the new tool has been submitted as [Pull Request #1
 
 * [[Build Command]] - used to build the various generated files
 * [[Diff Command]] - compare two INI files, regardless of order or format
-
-## RFC List
-
-* [[Proposal: JSON Source File Schema]]
-* [[RFC-GeneratedFileFormats]]
-* [[RFC-Schema]]
-* [[RFC-Capabilities]]
