@@ -1,6 +1,6 @@
 To ensure the future of BCP, there are now several maintainers:
 
-* [R. Moose](https://github.com/radmoose)
+* [RAD Moose](https://github.com/radmoose)
 * [James Titcumb](https://github.com/asgrim)
 * [Joshua Estes](https://github.com/JoshuaEstes)
 
