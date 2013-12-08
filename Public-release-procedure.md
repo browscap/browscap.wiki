@@ -1,0 +1,27 @@
+This is the procedure that needs to be carried out to update the public release version on [browscap.org](http://browscap.org/).
+
+## Preparing the build
+To do a release, first generate and test browscap.ini files using the [Browscap tool](https://github.com/browscap/browscap). Make sure they work :).
+
+When you are happy, increment the build number in [the BUILD file](https://github.com/browscap/browscap/blob/master/BUILD). This is an important step, but is temporary until Compomser supports SemVer 2.0.0 (see [issue #27](https://github.com/browscap/browscap/issues/27)). In the future, we will use SemVer 2.0.0 build numbers.
+
+## Update the version that Browscap.org offers
+Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), and run `composer update browscap/browscap` to update the version. This will update the composer.lock with the appropriate verison. When you do this, you should see something like this:
+
+```bash
+$ composer up
+Loading composer repositories with package information
+Updating dependencies (including require-dev)
+  - Updating browscap/browscap dev-master (8cdb830 => 7900a81)
+    Checking out 7900a81a35226bdc3670656be62de6ee0776372f
+
+Writing lock file
+Generating autoload files
+Generating new Browscap build: 5021-b8
+$
+```
+
+Note the `Generating new Browscap build` note at the end. Assuming you have the Browscap site set up locally, you should see the new updated version number displayed on your local copy of the Browscap site.
+
+## Deploy to Browscap.org
+Commit & push this change to master if you have permissions (or create a PR if not). The public website at [browscap.org](http://browscap.org/) does a `git pull` followed by a `composer install` every **5 minutes**, and as you have seen above, we have a Composer hook that creates the build for whatever version number is specified in the BUILD file in [browscap/browscap](https://github.com/browscap/browscap).
