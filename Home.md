@@ -17,6 +17,7 @@ The Browser Capabilities Project is currently undergoing a complete ground-up re
 * [How to contribute](https://github.com/browscap/browscap/blob/master/CONTRIBUTE.md)
 * [[Resource: User Agents Database]]
 * [[Resource: Platforms Database]]
+* [[Public Release Procedure]]
 
 ## Browscap Tool Commands
 
