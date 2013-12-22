@@ -43,3 +43,5 @@ return [
     ],
 ];
 ```
+
+The test itself is run in [`BrowscapTest\UserAgentsInfo`](https://github.com/browscap/browscap/blob/master/tests/BrowscapTest/UserAgentsTest.php). This test automatically runs a build and stores the generated INI files in the `/tmp` directory, and then uses the [`phpbrowscap`](https://github.com/browscap/browscap-php) library to load it and match the UAs specified in `TestUserAgents.php`.
