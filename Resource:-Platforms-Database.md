@@ -1,3 +1,5 @@
+# Platform Expansion
+
 The platforms database is designed to reduce repetition within the [[User Agent files|Resource: User Agents Database]]. When running a build, the platform "expansion" takes place, and replaces the `#PLATFORM#` token in UA matches with the interpolated platform match from the designated platform list.
 
 For example, if you had the following platforms database:
@@ -68,3 +70,18 @@ Win64=true
 ```
 
 Note that any properties in the platform definition are copied across into the child sections in the INI file (in the example, the `Platform`, `Win32` and `Win64` fields).
+
+# Platform Defintion
+
+The definition for a platform should look like the following JSON object:
+
+```
+{
+  /* Platform Identifier */: {
+    "match": /* Match string */,
+    "properties": {
+      /* Properties for expansion */
+    }
+  }
+}
+```
