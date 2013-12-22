@@ -18,7 +18,7 @@ The Browser Capabilities Project is currently undergoing a complete ground-up re
 * [[Resource: User Agents Database]]
 * [[Resource: Platforms Database]]
 * [[Public Release Procedure]]
-* [[Unit & Integration Testing]]
+* [[Unit & Integration Testing|Testing]]
 
 ## Browscap Tool Commands
 
