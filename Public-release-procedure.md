@@ -17,7 +17,18 @@ Updating dependencies (including require-dev)
 
 Writing lock file
 Generating autoload files
-Generating new Browscap build: 5021-b8
+Generating new Browscap build: 5026
+Resource folder: /var/www/browscap-site/vendor/browscap/browscap/resources
+Build folder: /var/www/browscap-site/build
+Generating full_asp_browscap.ini [ASP/FULL]
+Generating full_php_browscap.ini [PHP/FULL]
+Generating browscap.ini [ASP]
+Generating php_browscap.ini [PHP]
+Generating lite_asp_browscap.ini [ASP/LITE]
+Generating lite_php_browscap.ini [PHP/LITE]
+Generating browscap.xml [XML]
+Generating browscap.csv [CSV]
+Generating browscap.zip [ZIP]
 $
 ```
 
