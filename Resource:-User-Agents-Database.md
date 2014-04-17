@@ -1,4 +1,3 @@
-
 The user agents database is located in the **resources/user-agents** folder in the main repository. The folder is split up into sections depending on the type of user agent:
 
 * **resources/user-agents/apps** - contains UAs for native mobile apps, embedded apps and so on
@@ -100,6 +99,46 @@ Each user agent object (contained in the `userAgents` array described above) can
     "MinorVer": "0",
     "Tables": "true"
   }
+}
+```
+
+### Children Expansion
+
+If a browser has more than one version of useragent (independent from version and platforms), these different useragents should be added within the `children` definition, e.g.:
+
+```json
+{
+  "division": "Amoi",
+  "sortIndex": 2060,
+  "userAgents": [
+    {
+      "userAgent": "Amoi",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Browser": "Amoi",
+        "Platform": "JAVA",
+        "Platform_Maker": "Oracle",
+        "isMobileDevice": "true"
+      },
+      "children": [
+        {
+          "match": "AMOI\/R1A"
+        },
+        {
+          "match": "Amoi-A869\/Plat-V-FT\/WAP2.0\/MIDP2.0\/CLDC1.0"
+        },
+        {
+          "match": "Amoi-H9\/Plat-EMP\/WAP2.0\/MIDP2.0\/CLDC1.0"
+        },
+        {
+          "match": "Amoi-M6\/Plat-EMP\/WAP2.0\/MIDP2.0\/CLDC1.0"
+        },
+        {
+          "match": "Amoi-M8\/Plat-EMP\/WAP2.0\/MIDP2.0\/CLDC1.0"
+        }
+      ]
+    }
+  ]
 }
 ```
 
