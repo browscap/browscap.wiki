@@ -13,8 +13,6 @@ This proposal should dramatically help reduce the file size, and thus memory usa
  * `Browser`
  * `Platform`
  * `Version`
- * `MajorVer`
- * `MinorVer`
  * `isMobileDevice`
  * `isTablet`
  * `Device_Type`
@@ -22,6 +20,8 @@ This proposal should dramatically help reduce the file size, and thus memory usa
 *Standard versions*
 * Include all UAs
 * Include all the properties in the *Lite* versions plus:
+ * `MajorVer`
+ * `MinorVer`
  * `Win32`
  * `Win64`
  * `Browser_Maker`
