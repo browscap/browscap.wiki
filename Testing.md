@@ -7,13 +7,13 @@ The most important tests are run by the [BrowscapIniGeneratorTest->testGenerateF
 
 ## Integration Testing
 
-We also have an integration test which is intended to prevent any regressions in the files. To verify that a UA string gives the intended result, you can add a specification into the [tests/fixtures/TestUserAgents.php](https://github.com/browscap/browscap/blob/master/tests/fixtures/TestUserAgents.php) array. The format of the array is as such:
+We also have an integration test which is intended to prevent any regressions in the files. To verify that a UA string gives the intended result, you can add a specification into the [tests/fixtures/issues](https://github.com/browscap/browscap/tree/master/tests/fixtures/issues) folder as an array. The format of the array is as such:
 
 ```php
 <?php
 
 return [
-    'descriptive-name' => [
+    'descriptive-unique-name' => [
         'user-agent-to-test',
         [
             'Property1' => 'Value1',
@@ -25,7 +25,7 @@ return [
 
 Put into plain English, this test verifies that the UA definition matched by `user-agent-to-test` has `Property1` and `Property2` and that they have `Value1` and `Value2` as respective values.
 
-For example, the following test verifies that the UA string below evaluates to Chrome 27.0 on Android 4.2 and that it is flagged as a mobile device. Note that the descriptive name is `issue-7` as this bug was fixed for [#7](https://github.com/browscap/browscap/issues/7), so if this test were to break in the future, we can see exactly which one failed.
+For example, the following test verifies that the UA string below evaluates to Chrome 27.0 on Android 4.2 and that it is flagged as a mobile device. Note that the descriptive name is `issue-7` as this bug was fixed for [#7](https://github.com/browscap/browscap/issues/7), so if this test were to break in the future, we can see exactly which one failed. This test can be seen [here](https://github.com/browscap/browscap/blob/master/tests/fixtures/issues/issue-007.php)
 
 ```php
 <?php
