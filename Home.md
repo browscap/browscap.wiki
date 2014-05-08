@@ -9,7 +9,7 @@ The combination of functions built into web scripting languages like [PHP](http:
 ## Information
 
 * [[Roadmap]]
-* [How to contribute](https://github.com/browscap/browscap/blob/master/CONTRIBUTE.md)
+* [How to contribute](https://github.com/browscap/browscap/blob/master/CONTRIBUTING.md)
 * [[Resource: User Agents Database]]
 * [[Resource: Platforms Database]]
 * [[Public Release Procedure]]
