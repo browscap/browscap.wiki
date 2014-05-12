@@ -10,14 +10,14 @@ This package is based on [GaretJax/phpbrowscap](https://github.com/GaretJax/phpb
 PHP actually has a built-in method of parsing the browscap.ini file. However, for this method you must manually download the correct browscap.ini (any of the PHP versions) and configure PHP for the correct directory. This might not be possible in a shared host environment, so you might need to look at a userland implementation, e.g. the [browscap/browscap-php](https://github.com/browscap/browscap-php) package.
 
 ### WordPress plugin WP SlimStat
-The WordPress plugin WP SlimStat also uses browscap.ini, but it uses a customised version of the INI files which come bundled with the plugin. Visit [https://github.com/getusedtoit/wp-slimstat](https://github.com/getusedtoit/wp-slimstat) for more info.
+The WordPress plugin WP SlimStat also uses browscap.ini, but it uses a customised version of the INI files which come bundled with the plugin. Visit [getusedtoit/wp-slimstat](https://github.com/getusedtoit/wp-slimstat) for more info.
 
 # ASP
 ### Using browscap.dll
 You can use the browscap.dll (MSWC.BrowserType component) to parse the INI file in ASP. You would need to manaully download the browscap.ini files for this method.
 
 # C#
-There are no known methods to load the INI file in C# at the moment. A [feature request](https://github.com/browscap/browscap/issues/203) is open to implement this however.
+There are no known methods to load the INI file in C# at the moment. A feature request in browscap/browscap#203 is open to implement this however.
 
 # Pascal
 ### Udo Schmal's Pascal Class
