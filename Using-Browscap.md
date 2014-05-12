@@ -1,4 +1,4 @@
-Browscap is provided in several different formats, the most commonly used is the INI format.
+Browscap is provided in several different formats, the most commonly used is the INI format. The tool on GitHub at [browscap/browscap](https://github.com/browscap/browscap) itself can't be used directly on your site, this tool is ONLY used to generate the INI files to put on the official site at [browscap.org](http://browscap.org/). We also keep the issue tracker on here to make it easy for you to report missing/incorrect UA strings. In order to actually use the INI files, there are several options available to you, which are listed below.
 
 # PHP
 ### Using [browscap/browscap-php](https://github.com/browscap/browscap-php)
@@ -9,9 +9,12 @@ This package is based on [GaretJax/phpbrowscap](https://github.com/GaretJax/phpb
 ### Using [get_browser()](http://www.php.net/manual/en/function.get-browser.php)
 PHP actually has a built-in method of parsing the browscap.ini file. However, for this method you must manually download the correct browscap.ini (any of the PHP versions) and configure PHP for the correct directory. This might not be possible in a shared host environment, so you might need to look at a userland implementation, e.g. the [browscap/browscap-php](https://github.com/browscap/browscap-php) package.
 
+### WordPress plugin WP SlimStat
+The WordPress plugin WP SlimStat also uses browscap.ini, but it uses a customised version of the INI files which come bundled with the plugin. Visit [https://github.com/getusedtoit/wp-slimstat]() for more info.
+
 # ASP
 ### Using browscap.dll
-You can use the browscap.dll (MSWC.BrowserType component) to parse the INI file in ASP.
+You can use the browscap.dll (MSWC.BrowserType component) to parse the INI file in ASP. You would need to manaully download the browscap.ini files for this method.
 
 # C#
 There are no known methods to load the INI file in C# at the moment. A [feature request](https://github.com/browscap/browscap/issues/203) is open to implement this however.
