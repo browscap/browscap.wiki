@@ -17,7 +17,7 @@ The WordPress plugin WP SlimStat also uses browscap.ini, but it uses a customise
 You can use the browscap.dll (MSWC.BrowserType component) to parse the INI file in ASP. You would need to manaully download the browscap.ini files for this method.
 
 # C#
-There are no known methods to load the INI file in C# at the moment. A feature request in browscap/browscap#203 is open to implement this however.
+There are no known methods to load the INI file in C# at the moment. A feature request in [browscap/browscap#203](https://github.com/browscap/browscap/issues/203) is open to implement this however.
 
 # Pascal
 ### Udo Schmal's Pascal Class
