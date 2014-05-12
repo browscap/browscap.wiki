@@ -1,5 +1,8 @@
 Browscap is provided in several different formats, the most commonly used is the INI format.
 
+# Apache MOdule
+
+
 # PHP
 ### Using [browscap/browscap-php](https://github.com/browscap/browscap-php)
 > **This is an officially supported method of loading the files**
