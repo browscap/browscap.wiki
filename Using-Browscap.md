@@ -1,8 +1,5 @@
 Browscap is provided in several different formats, the most commonly used is the INI format.
 
-# Apache MOdule
-
-
 # PHP
 ### Using [browscap/browscap-php](https://github.com/browscap/browscap-php)
 > **This is an officially supported method of loading the files**
@@ -20,5 +17,8 @@ You can use the browscap.dll (MSWC.BrowserType component) to parse the INI file 
 There are no known methods to load the INI file in C# at the moment. A [feature request](https://github.com/browscap/browscap/issues/203) is open to implement this however.
 
 # Pascal
-### gocher68's method
-A contributor created a method of loading the files using Pascal. More info can be found at [http://www.gocher.me/browscap](http://www.gocher.me/browscap).
+### Udo Schmal's Pascal Class
+A contributor, Udo Schmal created a class for loading the files using Pascal. More info can be found at [http://www.gocher.me/browscap](http://www.gocher.me/browscap) (in German).
+
+### Udo Schmal's Apache Module
+Gocher also created an Apache module written in Pascal that loads the browscap.ini files. More info can be found at [http://www.gocher.me/browscap-apache-module](http://www.gocher.me/browscap-apache-module) (in German).
