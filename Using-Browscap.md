@@ -27,3 +27,7 @@ A contributor, Udo Schmal created a class for loading the files using Pascal. Mo
 
 ### Udo Schmal's Apache Module
 Gocher also created an Apache module written in Pascal that loads the browscap.ini files. More info can be found at [http://www.gocher.me/browscap-apache-module](http://www.gocher.me/browscap-apache-module) (in German).
+
+# ColdFusion
+
+https://github.com/henrylearn2rock/BrowscapCFC
