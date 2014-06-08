@@ -17,6 +17,9 @@ The WordPress plugin WP SlimStat also uses browscap.ini, but it uses a customise
 ### Crossjoin\Browscap
 A complete rewrite of the browscap/browscap-php library was done by contributor @ziege and is claimed to be much more memory-friendly. [https://github.com/crossjoin/Browscap](https://github.com/crossjoin/Browscap).
 
+# Python
+User @robertlabrie from @tnwinc made a Python script that parses the browscap.csv format. [https://github.com/tnwinc/TA-browscap_express](https://github.com/tnwinc/TA-browscap_express)
+
 # ASP
 ### Using browscap.dll
 You can use the browscap.dll (MSWC.BrowserType component) to parse the INI file in ASP. You would need to manaully download the browscap.ini files for this method.
