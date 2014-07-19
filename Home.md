@@ -13,6 +13,7 @@ The combination of functions built into web scripting languages like [PHP](http:
 * [How to contribute](https://github.com/browscap/browscap/blob/master/CONTRIBUTING.md)
 * [[Resource: User Agents Database]]
 * [[Resource: Platforms Database]]
+* [[Resource: Engines Database]]
 * [[Public Release Procedure]]
 * [[Unit & Integration Testing|Testing]]
 * [[Maintainers]]
