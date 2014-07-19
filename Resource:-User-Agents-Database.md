@@ -89,7 +89,7 @@ MinorVer="5"
 
 ### User Agent objects
 
-Each user agent object (contained in the `userAgents` array described above) can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties. The `platform` and the `engine` properties are optional and linked to the entries in their files. If defined these liked properties are default definitions for the platform or the engine and could be overwritten in the children sections.
+Each user agent object (contained in the `userAgents` array described above) can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties. The `platform` and the `engine` properties are optional and linked to the entries in their files. If defined these linked properties are default definitions for the platform or the engine and could be overwritten in the children sections.
 
 ```json
 {
