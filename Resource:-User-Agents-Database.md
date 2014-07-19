@@ -4,8 +4,8 @@ The user agents database is located in the **resources/user-agents** folder in t
 * **resources/user-agents/browsers** - contains UAs for normal browsers
 * **resources/user-agents/core** - core data - default properties and default (fallback) browser
 * **resources/user-agents/crawlers** - bots, crawlers, search engines etc.
-* **resources/engines.json - contains definitions about rendering engines with their versions and the defined properties
-* **resources/platforms.json - contains definitions about platforms with their versions and the defined properties
+* **resources/engines.json** - contains definitions about rendering engines with their versions and the defined properties
+* **resources/platforms.json** - contains definitions about platforms with their versions and the defined properties
 
 All files are described in a JSON file format.
 
