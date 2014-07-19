@@ -184,7 +184,7 @@ Platforms can be found in the [Resource: Platforms Database] file.
 ### Division object reference
 
 * **division**: Name of the division (output as an INI comment)
-* **versions**: Enable version expansion for the specified versions
+* **versions**: (optional) Enable version expansion for the specified versions
 * **sortIndex**: Global sort index
 * **lite**: (optional) Flag to show that the division will be part of the lite version of the output files
 * **userAgents**: Array of user agents
@@ -195,7 +195,7 @@ Platforms can be found in the [Resource: Platforms Database] file.
 * **platform**: (optional) an Platform Name which is used as default for the User Agent
 * **engine**: (optional) an Engine Name which is used for the User Agent
 * **properties**: Array of properties
-* **children**: Children object
+* **children**: Array of Children objects
 
 ### Children object reference
 
@@ -214,4 +214,46 @@ Platforms can be found in the [Resource: Platforms Database] file.
 
 * **Parent**: Parent user agent
 * **Comment**: A comment about the UA
-* *more tbc*
+* **Browser**: The Name of the Browser
+* **Browser_Type**: The Type of the Browser, it may have one of these values: `Browser`, `Application`, `Bot/Crawler` or `unknown`
+* **Browser_Bits**: The number of bits, it may have one of these values: "0", "8", "16", "32", or "64"
+* **Browser_Maker**: The Name of the company or organsation who created the Browser
+* **Browser_Modus**: The Modus the Browser is running, only relevant for mobile Browsers who can activate a `Desktop Mode`
+* **Version**: The Version of the Browser
+* **MajorVer**: The Major Version Part of `Version`
+* **MinorVer**: The Minor Version Part of `Version`
+* **Platform**: The Name of the Platform the Browser is running on
+* **Platform_Version**: The Version of the Platform
+* **Platform_Description**: A Description for the Platform
+* **Platform_Bits**: The number of bits, it may have one of these values: "0", "8", "16", "32", or "64"
+* **Platform_Maker**: The Name of the company or organsation who created the Platform
+* **Alpha**: A Flag to sign the Browser as `Aplha` Version
+* **Beta**:  A Flag to sign the Browser as `Beta` Version
+* **Win16**: A Flag to sign the Browser is running on 16Bit Windows, deprecated, please use the `Platform_Bits` property instead
+* **Win32**: A Flag to sign the Browser is running on 32Bit Windows, deprecated, please use the `Platform_Bits` property instead
+* **Win64**: A Flag to sign the Browser is running on 64Bit Windows, deprecated, please use the `Platform_Bits` property instead
+* **Frames**: A Flag to sign the Browser is supporting `Frames`
+* **IFrames**: A Flag to sign the Browser is supporting `IFrames`
+* **Tables**: A Flag to sign the Browser is supporting `Tables`
+* **Cookies**: A Flag to sign the Browser is supporting `Cookies`, be aware that the user often can deactivate cookies
+* **BackgroundSounds**: A Flag to sign the Browser is supporting `Background Sounds` (should only be true for Browsers using the Trident engine)
+* **JavaScript**: A Flag to sign the Browser is supporting `JavaScript`, be aware that the user often can deactivate JavaScript
+* **VBScript**: A Flag to sign the Browser is supporting `VB Script` (should only be true for Browsers using the Trident engine)
+* **JavaApplets**: A Flag to sign the Browser is supporting `Java Applets`
+* **ActiveXControls**: A Flag to sign the Browser is supporting `ActiveX Controls` (should only be true for Browsers using the Trident engine)
+* **isMobileDevice**: A Flag to sign the Browser is running on a mobile device
+* **isTablet**: A Flag to sign the Browser is running on a tablet device
+* **isSyndicationReader**: A Flag to sign the Browser is a `RSS Reader`
+* **Crawler**: A Flag to sign the Browser is a Bot/Crawler
+* **CssVersion**: The Major Version of CSS the Browser is supporting
+* **AolVersion**: The AOL Version (deprecated)
+* **Device_Name**: The (Marketing) Name of the Device
+* **Device_Maker**: The Name of the company or organsation who created the Device (e.g. Apple Inc)
+* **Device_Type**: The Type of the Device, it may have one of these values: `Mobile Phone`, `Mobile Device`, `Tablet`, `Desktop`, `TV Device` or `unknown`
+* **Device_Pointing_Method**: The Method who Objects are pointed with on the device, it may have one of these values: `mouse`, `touchscreen` or `unknown`
+* **Device_Code_Name**: A Codename of the Device to differ Devices with the same `Device_Name`
+* **Device_Brand_Name**: The Name of the company the device is branded with (e.g. Apple)
+* **RenderingEngine_Name**: The Name of the Engine
+* **RenderingEngine_Version**: The Version of the Engine
+* **RenderingEngine_Description**: A Description about the Engine
+* **RenderingEngine_Maker**: The Name of the company or organsation who created the Engine
