@@ -217,7 +217,7 @@ Platforms can be found in the [Resource: Platforms Database] file.
 * **Parent**: Parent user agent
 * **Comment**: A comment about the UA
 * **Browser**: The Name of the Browser
-* **Browser_Type**: The Type of the Browser, it may have one of these values: `Browser`, `Application`, `Bot/Crawler` or `unknown`
+* **Browser_Type**: The Type of the Browser, it may have one of these values: `Browser`, `Application`, `Bot/Crawler`, `Useragent Anonymizer`, `Offline Browser`, `Multimedia Player`, `Library`, `Feed Reader`, `Email Client` or `unknown`
 * **Browser_Bits**: The number of bits, it may have one of these values: "0", "8", "16", "32", or "64"
 * **Browser_Maker**: The Name of the company or organsation who created the Browser
 * **Browser_Modus**: The Modus the Browser is running, only relevant for mobile Browsers who can activate a `Desktop Mode`
@@ -233,8 +233,8 @@ Platforms can be found in the [Resource: Platforms Database] file.
 * **CssVersion**: The Major Version of CSS the Browser is supporting
 * **Device_Name**: The (Marketing) Name of the Device
 * **Device_Maker**: The Name of the company or organsation who created the Device (e.g. Apple Inc)
-* **Device_Type**: The Type of the Device, it may have one of these values: `Mobile Phone`, `Mobile Device`, `Tablet`, `Desktop`, `TV Device` or `unknown`
-* **Device_Pointing_Method**: The Method who Objects are pointed with on the device, it may have one of these values: `mouse`, `touchscreen` or `unknown`
+* **Device_Type**: The Type of the Device, it may have one of these values: `Mobile Phone`, `Mobile Device`, `Tablet`, `Desktop`, `TV Device`, `Console`, `FonePad`, `Ebook Reader`, `Car Entertainment System` or `unknown`
+* **Device_Pointing_Method**: The Method who Objects are pointed with on the device, it may have one of these values: `mouse`, `touchscreen`, `joystick`, `stylus`, `clickwheel`, `trackpad`, `trackball` or `unknown`
 * **Device_Code_Name**: A Codename of the Device to differ Devices with the same `Device_Name`
 * **Device_Brand_Name**: The Name of the company the device is branded with (e.g. Apple)
 * **RenderingEngine_Name**: The Name of the Engine
