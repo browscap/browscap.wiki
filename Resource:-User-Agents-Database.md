@@ -244,6 +244,8 @@ Platforms can be found in the [Resource: Platforms Database] file.
 
 #### mostly unmaintained Properties
 
+Theses properties are not activily maintained. Expect the first two ones it should be possible to detect these properties with Javascript better.
+
 * **Alpha**: A Flag to sign the Browser as `Aplha` Version
 * **Beta**:  A Flag to sign the Browser as `Beta` Version
 * **Frames**: A Flag to sign the Browser is supporting `Frames`
@@ -257,6 +259,8 @@ Platforms can be found in the [Resource: Platforms Database] file.
 * **ActiveXControls**: A Flag to sign the Browser is supporting `ActiveX Controls` (should only be true for Browsers using the Trident engine)
 
 #### deprecated Properties
+
+Theses properties are maintained, but deprecated. Replacement properties have been added some time ago.
 
 * **Win16**: A Flag to sign the Browser is running on 16Bit Windows, please use the `Platform_Bits` property instead
 * **Win32**: A Flag to sign the Browser is running on 32Bit Windows, please use the `Platform_Bits` property instead
