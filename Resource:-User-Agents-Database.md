@@ -4,8 +4,10 @@ The user agents database is located in the **resources/user-agents** folder in t
 * **resources/user-agents/browsers** - contains UAs for normal browsers
 * **resources/user-agents/core** - core data - default properties and default (fallback) browser
 * **resources/user-agents/crawlers** - bots, crawlers, search engines etc.
+* **resources/engines.json - contains definitions about rendering engines with their versions and the defined properties
+* **resources/platforms.json - contains definitions about platforms with their versions and the defined properties
 
-The user agents are described in a JSON file format.
+All files are described in a JSON file format.
 
 ## Format
 
@@ -27,6 +29,7 @@ The UA file for this would look like:
 {
   "division": "Division Name",
   "sortIndex": 1120,
+  "lite": true,
   "userAgents": [
     {
       "userAgent": "UserAgent\/1.*",
@@ -39,7 +42,7 @@ The UA file for this would look like:
 }
 ```
 
-The sort index is a "global" sort index which allows overall ordering of the Browscap INI files. The `userAgents` property should contain an array of "User Agent objects" (see reference below).
+The sort index is a "global" sort index which allows overall ordering of the Browscap files. The `lite` property marks a division to be rendered into the lite version of the Browscap files. The `userAgents` property should contain an array of "User Agent objects" (see reference below).
 
 #### Version Expansion
 
@@ -86,11 +89,13 @@ MinorVer="5"
 
 ### User Agent objects
 
-Each user agent object (contained in the `userAgents` array described above) can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties:
+Each user agent object (contained in the `userAgents` array described above) can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties. The `platform` and the `engine` properties are optional and linked to the entries in their files. If defined these liked properties are default definitions for the platform or the engine and could be overwritten in the children sections.
 
 ```json
 {
   "userAgent": "Foo\/1.* Bar\/10.*",
+  "platform": "PlatformX",
+  "engine": "EngineY",
   "properties": {
     "Parent": "DefaultProperties",
     "Comment": "Foo Bar browser",
@@ -134,13 +139,19 @@ If a browser has more than one version of useragent (independent from version an
           "match": "Amoi-M6\/Plat-EMP\/WAP2.0\/MIDP2.0\/CLDC1.0"
         },
         {
-          "match": "Amoi-M8\/Plat-EMP\/WAP2.0\/MIDP2.0\/CLDC1.0"
+          "match": "Amoi-M8\/Plat-EMP\/WAP2.0\/MIDP2.0\/CLDC1.0",
+          "engine": "Gecko",
+          "properties": {
+            "isMobileDevice": "false"
+          }
         }
       ]
     }
   ]
 }
 ```
+
+A Child definition may include its own properties Array. This should only used for properties which differs for that specific Child from its UserAgent Parent. If a Child definition has a different rendering engine, a Child section can have a `engine` property.
 
 ### Platform Expansion
 
@@ -175,18 +186,23 @@ Platforms can be found in the [Resource: Platforms Database] file.
 * **division**: Name of the division (output as an INI comment)
 * **versions**: Enable version expansion for the specified versions
 * **sortIndex**: Global sort index
+* **lite**: (optional) Flag to show that the division will be part of the lite version of the output files
 * **userAgents**: Array of user agents
 
 ### User Agent object reference
 
 * **userAgent**: Identifier, or User Agent match
+* **platform**: (optional) an Platform Name which is used as default for the User Agent
+* **engine**: (optional) an Engine Name which is used for the User Agent
 * **properties**: Array of properties
 * **children**: Children object
 
 ### Children object reference
 
 * **match**: User Agent match
-* **platforms**: Enables platform expansion for the specified platforms
+* **properties**: (optional) Array of properties
+* **engine**: (optional) an Engine Name which is used for the User Agent
+* **platforms**: (optional) Enables platform expansion for the specified platforms
 
 ### Tags reference
 
