@@ -79,7 +79,7 @@ The definition for a platform should look like the following JSON object:
 {
   /* Platform Identifier */: {
     "match": /* Match string */,
-    "inherites": /* optional Parent Identifier */,
+    "inherits": /* optional Parent Identifier */,
     "properties": {
       /* Properties for expansion */
     }
