@@ -1,8 +1,8 @@
-# Engine Expansion
+# Rendering Engine Expansion
 
-The engines database is designed to reduce repetition within the [[User Agent files|Resource: User Agents Database]]. When running a build, the engine "expansion" takes place. Unlike the [[Platform Expansion|Resource: Platforms Database]] there is no replacement of any placeholders.
+The rendering engines database is designed to reduce repetition within the [[User Agent files|Resource: User Agents Database]]. When running a build, the engine "expansion" takes place. Unlike the [[Platform Expansion|Resource: Platforms Database]] there is no replacement of any placeholders.
 
-For example, if you had the following platforms database:
+For example, if you had the following engines database:
 
 ```json
 {
@@ -14,7 +14,7 @@ For example, if you had the following platforms database:
       }
     },
     "Engine2": {
-      "inherites": "Engine1",
+      "inherits": "Engine1",
       "properties": {
         "RenderingEngine_Version": "2.0"
       }
@@ -64,14 +64,14 @@ RenderingEngine_Version="2.0"
 
 Note that any properties in the engine definition are copied across into the child sections in the INI file (in the example, the `RenderingEngine_Version` field).
 
-# Engine Defintion
+# Engine Definition
 
 The definition for a engine should look like the following JSON object:
 
 ```
 {
   /* Engine Identifier */: {
-    "inherites": /* optional Parent Identifier */,
+    "inherits": /* optional Parent Identifier */,
     "properties": {
       /* Properties for expansion */
     }
