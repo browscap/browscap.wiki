@@ -45,4 +45,6 @@ Gocher also created an Apache module written in Pascal that loads the browscap.i
 https://github.com/henrylearn2rock/BrowscapCFC
 
 # Ruby
-A Ruby Gem exists over at [https://rubygems.org/gems/browscap](https://rubygems.org/gems/browscap).
+Ruby Gems exists for:
+* [https://rubygems.org/gems/browscap](https://rubygems.org/gems/browscap)
+* [https://rubygems.org/gems/robworley-browscap](https://rubygems.org/gems/robworley-browscap)
