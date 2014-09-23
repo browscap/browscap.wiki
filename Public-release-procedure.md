@@ -13,10 +13,10 @@ $ git push --tags
 ```
 
 ### Update the version that Browscap.org offers
-Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), and run `composer update browscap/browscap` to update the version. This will update the composer.lock with the appropriate verison. When you do this, you should see something like this:
+Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), edit `composer.json` file to point to the correct tag (e.g. `dev-master#c82de491`) and run `composer up browscap/browscap` to update the version. This will update the composer.lock with the appropriate version. When you do this, you should see something like this:
 
 ```bash
-$ composer up
+$ composer up browscap/browscap
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
   - Updating browscap/browscap dev-master (8cdb830 => 7900a81)
