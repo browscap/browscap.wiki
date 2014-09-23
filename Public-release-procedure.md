@@ -5,6 +5,13 @@ To do a release, first generate and test browscap.ini files using the [Browscap 
 
 When you are happy, increment the build number in [the BUILD file](https://github.com/browscap/browscap/blob/master/BUILD). This is an important step, but is temporary until Compomser supports SemVer 2.0.0 (see [issue #27](https://github.com/browscap/browscap/issues/27)). In the future, we will use SemVer 2.0.0 build numbers.
 
+Create & push a tag for the build number, e.g.:
+
+```bash
+$ git tag -a 5033 -m "Build 5033"
+$ git push --tags
+```
+
 ### Update the version that Browscap.org offers
 Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), and run `composer update browscap/browscap` to update the version. This will update the composer.lock with the appropriate verison. When you do this, you should see something like this:
 
