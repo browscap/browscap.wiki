@@ -39,10 +39,15 @@ Generating browscap.zip [ZIP]
 $
 ```
 
-Note the `Generating new Browscap build` note at the end. Assuming you have the Browscap site set up locally, you should see the new updated version number displayed on your local copy of the Browscap site.
+Note the additional output starting `Generating new Browscap build` at the end - this is the build being generated and will take some time. Assuming you have the Browscap site set up locally, you should see the new updated version number displayed on your local copy of the Browscap site.
 
 ### Deploy to Browscap.org
-**The automated process is currently on hold...**
-> Commit & push this change to master if you have permissions (or create a PR if not). The public website at [browscap.org](http://browscap.org/) does a `git pull` followed by a `composer install` every **5 minutes**, and as you have seen above, we have a Composer hook that creates the build for whatever version number is specified in the BUILD file in [browscap/browscap](https://github.com/browscap/browscap).
 
-This is on hold at the moment due to the amount of time it takes to generate the files, so a local generation is performed, and then a .tgz containing the files and updated cache is uploaded to ensure minimal disruption to the production server. I will look into automating this procedure...
+Commit & push this change to master if you have permissions (or create a PR if not). Once the changes are merged into master, you'll need to get the site deployed. The following process should be followed to deploy the site (if you have access to the server):
+
+```bash
+$ git pull
+$ composer install
+```
+
+The composer install process will take a very long time as once dependencies are installed, the build itself is generated automatically according to the BUILD_NUMBER file in [browscap/browscap](https://github.com/browscap/browscap).
