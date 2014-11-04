@@ -19,23 +19,23 @@ Once happy, check out the latest [browscap/browscap-site](https://github.com/bro
 $ composer up browscap/browscap
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
-  - Updating browscap/browscap dev-master (8cdb830 => 7900a81)
-    Checking out 7900a81a35226bdc3670656be62de6ee0776372f
+  - Updating browscap/browscap dev-master (0a62361 => 112b589)
+    The package has modified files:
+    M bin/browscap
+    Discard changes [y,n,v,s,?]? s
+    Checking out 112b5896
+    Re-applying stashed changes
 
 Writing lock file
 Generating autoload files
-Generating new Browscap build: 5026
-Resource folder: /var/www/browscap-site/vendor/browscap/browscap/resources
-Build folder: /var/www/browscap-site/build
-Generating full_asp_browscap.ini [ASP/FULL]
-Generating full_php_browscap.ini [PHP/FULL]
-Generating browscap.ini [ASP]
-Generating php_browscap.ini [PHP]
-Generating lite_asp_browscap.ini [ASP/LITE]
-Generating lite_php_browscap.ini [PHP/LITE]
-Generating browscap.xml [XML]
-Generating browscap.csv [CSV]
-Generating browscap.zip [ZIP]
+Generating new Browscap build: 5035
+  - Creating build folder
+  - Setting up logging
+  - Creating writer collection
+  - Creating actual build
+  - Generating metadata
+  - Updating symlink to point to 5035
+All done
 $
 ```
 
