@@ -16,7 +16,7 @@ $ git push --tags
 Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), edit `composer.json` file to point to the correct tag (e.g. `dev-master#c82de491`) and run `composer up browscap/browscap` to update the version. This will update the composer.lock with the appropriate version. When you do this, you should see something like this:
 
 ```bash
-$ composer up browscap/browscap
+$ hhvm /usr/local/bin/composer up browscap/browscap
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
   - Updating browscap/browscap dev-master (0a62361 => 112b589)
@@ -41,13 +41,15 @@ $
 
 Note the additional output starting `Generating new Browscap build` at the end - this is the build being generated and will take some time. Assuming you have the Browscap site set up locally, you should see the new updated version number displayed on your local copy of the Browscap site.
 
+Also note that we *highly* recommend using HHVM to run composer install - it will take about 3-5 minutes with HHVM, but around 30-45 minutes with normal PHP.
+
 ### Deploy to Browscap.org
 
 Commit & push this change to master if you have permissions (or create a PR if not). Once the changes are merged into master, you'll need to get the site deployed. The following process should be followed to deploy the site (if you have access to the server):
 
 ```bash
 $ git pull
-$ composer install
+$ hhvm /usr/local/bin/composer install
 ```
 
 The composer install process will take a very long time as once dependencies are installed, the build itself is generated automatically according to the BUILD_NUMBER file in [browscap/browscap](https://github.com/browscap/browscap).
