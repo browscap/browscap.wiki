@@ -96,7 +96,7 @@ The definition for a device should look like the following JSON object:
 }
 ```
 
-# Device Property Defintion
+# Device Property Definition
 
 For device information we have the following properties.
 
