@@ -96,13 +96,13 @@ A description about the engine and where the engine is used.
 The Company/Organisation which created or maintained the engine.
 
 ## BackgroundSounds
-This property is set to true if the engine supports the `bgsound` HTML element/attribute. This property should only be true for Trident. 
+This property is set to true if the engine supports the `bgsound` HTML element/attribute. This property should only be true for Trident. This property should be seen as deprecated.
 
 ## VBScript
-This property is set to true if the engine supports VB Script. This property should only be true for Trident.
+This property is set to true if the engine supports VB Script. This property should only be true for Trident. This property should be seen as deprecated.
 
 ## JavaApplets
-This property is set to true if the engine supports the `applet` HTML element. This property should only be true for Trident, Gecko and WebKit (Safari), but not for Chrome and Opera. The `applet` HTML element is deprecated for HTML5.
+This property is set to true if the engine supports the `applet` HTML element. This property should only be true for Trident, Gecko and WebKit (Safari), but not for Chrome and Opera. The `applet` HTML element is deprecated for HTML5. This property should be seen as deprecated.
 
 ## ActiveXControls
-This property is set to true if the engine supports Active X. This property should only be true for Trident.
+This property is set to true if the engine supports Active X. This property should only be true for Trident. This property should be seen as deprecated.
