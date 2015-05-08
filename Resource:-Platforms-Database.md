@@ -116,4 +116,4 @@ This property holds the number of bits, the browser is compiled with. On Windows
 This property holds the number of bits, the plaform has.
 
 ### Notice
-Platforms like Android or OS X dont give information about the bit count. These platforms are set to 32 Bit.
+Some Platforms (e.g. Android, OS X) dont give information about the bit count. These platforms are set to 32 Bit.
