@@ -78,3 +78,31 @@ The definition for a engine should look like the following JSON object:
   }
 }
 ```
+
+# Engine Property Definition
+
+For engine information we have the following properties.
+
+## RenderingEngine_Name
+This is the Name of the Engine.
+
+## RenderingEngine_Version
+This is the version of the engine. For some engines (e.g. WebKit, Blink) we dont detect the version, because this would blow up the size of the browscap.* files too much.
+
+## RenderingEngine_Description
+A description about the engine and where the engine is used.
+
+## RenderingEngine_Maker
+The Company/Organisation which created or maintained the engine.
+
+## BackgroundSounds
+This property is set to true if the engine supports the `bgsound` HTML element/attribute. This property should only be true for Trident. 
+
+## VBScript
+This property is set to true if the engine supports VB Script. This property should only be true for Trident.
+
+## JavaApplets
+This property is set to true if the engine supports the `applet` HTML element. This property should only be true for Trident, Gecko and WebKit (Safari), but not for Chrome and Opera. The `applet` HTML element is deprecated for HTML5.
+
+## ActiveXControls
+This property is set to true if the engine supports Active X. This property should only be true for Trident.
