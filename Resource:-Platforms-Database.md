@@ -95,7 +95,7 @@ For platform information we have the following properties.
 This is the Name of the platform.
 
 ## Platform_Description
-This is a desiption about the platform
+This is a description about the platform
 
 ## Platform_Maker
 The Comany/Organisation who builds/maintaines the platform
