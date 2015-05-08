@@ -86,3 +86,34 @@ The definition for a platform should look like the following JSON object:
   }
 }
 ```
+
+# Platform Property Definition
+
+For platform information we have the following properties.
+
+## Platform
+This is the Name of the platform.
+
+## Platform_Description
+This is a desiption about the platform
+
+## Platform_Maker
+The Comany/Organisation who builds/maintaines the platform
+
+## Win16
+This property is set to "true" if the platform is a 16 bit windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
+
+## Win32
+This property is set to "true" if the platform is a 32 bit windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
+
+## Win64
+This property is set to "true" if the platform is a 64 bit windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
+
+## Browser_Bits
+This property holds the number of bits, the browser is compiled with. On Windows it is possible to run a 32 Bit application on a 64 Bit system.
+
+## Platform_Bits
+This property holds the number of bits, the plaform has.
+
+### Notice
+Platforms like Android or OS X dont give information about the bit count. These platforms are set to 32 Bit.
