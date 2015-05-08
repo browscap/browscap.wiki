@@ -101,13 +101,13 @@ This is a description about the platform
 The Comany/Organisation who builds/maintaines the platform
 
 ## Win16
-This property is set to "true" if the platform is a 16 bit windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
+This property is set to "true" if the platform is a 16 bit Windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
 
 ## Win32
-This property is set to "true" if the platform is a 32 bit windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
+This property is set to "true" if the platform is a 32 bit Windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
 
 ## Win64
-This property is set to "true" if the platform is a 64 bit windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
+This property is set to "true" if the platform is a 64 bit Windows version. This property should be seen as deprecated. The properties `Browser_Bits` and `Platform_Bits` should be used instead.
 
 ## Browser_Bits
 This property holds the number of bits, the browser is compiled with. On Windows it is possible to run a 32 Bit application on a 64 Bit system.
