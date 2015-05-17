@@ -49,7 +49,7 @@ Commit & push this change to master if you have permissions (or create a PR if n
 
 ```bash
 $ git pull
-$ hhvm /usr/local/bin/composer install
+$ hhvm /usr/local/bin/composer install --optimize-autoloader --no-dev
 ```
 
 The composer install process will take a very long time as once dependencies are installed, the build itself is generated automatically according to the BUILD_NUMBER file in [browscap/browscap](https://github.com/browscap/browscap).
