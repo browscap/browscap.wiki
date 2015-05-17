@@ -53,3 +53,14 @@ $ hhvm /usr/local/bin/composer install --optimize-autoloader --no-dev
 ```
 
 The composer install process will take a very long time as once dependencies are installed, the build itself is generated automatically according to the BUILD_NUMBER file in [browscap/browscap](https://github.com/browscap/browscap).
+
+Once updated, you'll need to restart Apache and Varnish:
+
+```bash
+$ sudo service apache2 reload
+$ sudo service varnish reload
+```
+
+Also you may need to clear the [CloudFlare cache](https://www.cloudflare.com/a/overview/browscap.org).
+
+It is then recommended to re-initialise the UA lookup tool. First, `cd .cache && rm *` then run any search - it will take a short while to download the browscap.ini and re-cache the file.
