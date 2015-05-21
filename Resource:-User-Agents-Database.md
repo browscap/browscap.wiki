@@ -244,9 +244,9 @@ Platforms can be found in the [Resource: Platforms Database] file.
 
 #### mostly unmaintained Properties
 
-Theses properties are not activily maintained. Expect the first two ones it should be possible to detect these properties with Javascript better.
+Theses properties are not actively maintained. Except the first two ones it should be possible to detect these properties with Javascript better.
 
-* **Alpha**: A Flag to sign the Browser as `Aplha` Version
+* **Alpha**: A Flag to sign the Browser as `Alpha` Version
 * **Beta**:  A Flag to sign the Browser as `Beta` Version
 * **Frames**: A Flag to sign the Browser is supporting `Frames`
 * **IFrames**: A Flag to sign the Browser is supporting `IFrames`
