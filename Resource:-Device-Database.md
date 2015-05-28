@@ -1,4 +1,4 @@
-# Desvice Expansion
+# Device Expansion
 
 The device database is designed to reduce repetition within the [[User Agent files|Resource: User Agents Database]]. When running a build, the device "expansion" takes place. Unlike the [[Platform Expansion|Resource: Platforms Database]] there is no replacement of any placeholders.
 
@@ -82,7 +82,7 @@ isTablet=false
 
 Note that any properties in the device definition are copied across into the child sections in the INI file.
 
-# Device Defintion
+# Device Definition
 
 The definition for a device should look like the following JSON object:
 
@@ -107,10 +107,10 @@ This is the device key from the UA expect we find something else with Google.
 This is the marketing name for the device. Some device makers (e.g. Samsung) have more than one code name for one marketing name. This may be different for market regions, features or vendors.
 
 ## Device_Maker
-The Comany who builds the device
+The company who builds the device.
 
 ## Device_Brand_Name
-The Company which the device is branded with (e.g. Google for the Nexus series)
+The company which the device is branded with (e.g. Google for the Nexus series).
 
 ## Device_Type
 This property holds the information about the type of the device. These values are possible:
