@@ -8,6 +8,7 @@ When you are happy, increment the build number in [the BUILD_NUMBER file](https:
 Create & push a tag for the build number, e.g.:
 
 ```bash
+$ git push
 $ git tag -a 5035 -m "Build 5035"
 $ git push --tags
 ```
