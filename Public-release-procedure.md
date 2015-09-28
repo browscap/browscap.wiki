@@ -9,33 +9,34 @@ Create & push a tag for the build number, e.g.:
 
 ```bash
 $ git push
-$ git tag -a 5035 -m "Build 5035"
+$ git tag -a 6007 -m "Build 6007"
 $ git push --tags
 ```
 
 ### Update the version that Browscap.org offers
-Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), edit `composer.json` file to point to the correct tag (e.g. `dev-master#c82de491`) and run `hhvm /usr/local/bin/composer up browscap/browscap` to update the version. This will update the composer.lock with the appropriate version. When you do this, you should see something like this:
+Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), edit `composer.json` file to point to the correct tag (e.g. `dev-master#d55e759`) and run `hhvm /usr/local/bin/composer up browscap/browscap` to update the version. This will update the composer.lock with the appropriate version. When you do this, you should see something like this:
 
 ```bash
 $ hhvm /usr/local/bin/composer up browscap/browscap
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
-  - Updating browscap/browscap dev-master (0a62361 => 112b589)
-    The package has modified files:
-    M bin/browscap
-    Discard changes [y,n,v,s,?]? s
-    Checking out 112b5896
-    Re-applying stashed changes
+  - Updating browscap/browscap dev-master (2f8109c => d55e759)
+    Checking out d55e759
+
+  - Updating browscap/browscap dev-master (2f8109c => d55e759)
+    Checking out d55e759
 
 Writing lock file
 Generating autoload files
-Generating new Browscap build: 5035
+> BrowscapSite\Tool\ComposerHook::postUpdate
+Generating new Browscap build: 6007
   - Creating build folder
+  - Log level set to 250
   - Setting up logging
   - Creating writer collection
   - Creating actual build
   - Generating metadata
-  - Updating symlink to point to 5035
+  - Updating symlink to point to 6007
 All done
 $
 ```
