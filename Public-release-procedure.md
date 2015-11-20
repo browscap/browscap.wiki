@@ -5,11 +5,11 @@ To do a release, first generate and test browscap.ini files using the [Browscap 
 
 When you are happy, increment the build number in [the BUILD_NUMBER file](https://github.com/browscap/browscap/blob/master/BUILD_NUMBER). This is an important step, but is temporary until Compomser supports SemVer 2.0.0 (see [issue #27](https://github.com/browscap/browscap/issues/27)). In the future, we will use SemVer 2.0.0 build numbers.
 
-Create & push a tag for the build number, e.g.:
+Create & push a signed tag for the build number, e.g.:
 
 ```bash
 $ git push
-$ git tag -a 6007 -m "Build 6007"
+$ git tag -s 6007 -m "Build 6007"
 $ git push --tags
 ```
 
