@@ -93,3 +93,6 @@ The intended use cases are:
 
 ## Comparison
 
+This comparison from [Martin Keckeis](https://github.com/ThaDafinser) helps to illustrate the typical results you might expect from the various files. Please note, this comparison was done with the *6012* version, on 10th March 2016, and is only presented for indicative purposes.
+
+![image](https://cloud.githubusercontent.com/assets/533017/13663366/5d498f14-e6a1-11e5-8549-3489feaf357a.png)
