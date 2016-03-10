@@ -36,7 +36,7 @@ Device_Pointing_Method="unknown"
 ## Full
 "full" has all UAs and all fields:
 
-```
+```ini
 [DefaultProperties]
 Comment="DefaultProperties"
 Browser="DefaultProperties"
