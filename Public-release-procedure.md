@@ -65,6 +65,4 @@ $ sudo service varnish reload
 
 Also you may need to clear the [CloudFlare cache](https://www.cloudflare.com/a/overview/browscap.org).
 
-It is then recommended to re-initialise the UA lookup tool. First, `cd .cache && rm *` then run any search - it will take a short while to download the browscap.ini and re-cache the file.
-
 The Travis-CI cache should also be cleared on https://travis-ci.org/browscap/browscap-php/caches
