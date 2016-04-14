@@ -53,5 +53,5 @@ Ruby Gems exists for:
 Browscap can be used in Splunk - see [here](https://robertlabrie.wordpress.com/2014/09/04/splunk-user-agent-string-lookups-with-ta-browscap_express/)
 
 # Java
-
+* https://github.com/ankushs92/Browscap4j
 * https://github.com/browscap/browscap/issues/566
