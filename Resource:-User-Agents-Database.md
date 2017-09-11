@@ -268,4 +268,10 @@ Theses properties are maintained, but deprecated. Replacement properties have be
 * **isMobileDevice**: A Flag to sign the Browser is running on a mobile device, please use the `Device_Type` property
 * **isTablet**: A Flag to sign the Browser is running on a tablet device, please use the `Device_Type` property
 * **Crawler**: A Flag to sign the Browser is a Bot/Crawler, please use the `Browser_Type` property
+
+These properties are unmaintained and deprecated. No replacement properties are available.
+
 * **AolVersion**: The AOL Version
+* **PropertyName**: This is an unmaintained Property which is available in the CSV and XML format only.
+* **MasterParent**: This is an unmaintained Property which is available in the CSV and XML format only.
+* **LiteMode**: This is an unmaintained Property which is available in the CSV and XML format only.
