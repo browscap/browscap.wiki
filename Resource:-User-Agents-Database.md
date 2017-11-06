@@ -1,9 +1,16 @@
 The user agents database is located in the **resources/user-agents** folder in the main repository. The folder is split up into sections depending on the type of user agent:
 
+* **resources/core** - core data - default properties and default (fallback) browser
+
 * **resources/user-agents/apps** - contains UAs for native mobile apps, embedded apps and so on
 * **resources/user-agents/browsers** - contains UAs for normal browsers
-* **resources/user-agents/core** - core data - default properties and default (fallback) browser
 * **resources/user-agents/crawlers** - bots, crawlers, search engines etc.
+* **resources/user-agents/email-clients** - contains UAs for email clients
+* **resources/user-agents/feed-readers** - contains UAs for feed readers
+* **resources/user-agents/multimedia-players** - contains UAs for multimedia players
+* **resources/user-agents/offline-browsers** - contains UAs for offline browsers
+* **resources/user-agents/tools** - contains UAs for tools
+
 * **resources/engines.json** - contains definitions about rendering engines with their versions and the defined properties
 * **resources/platforms.json** - contains definitions about platforms with their versions and the defined properties
 
