@@ -35,9 +35,7 @@ All done
 $
 ```
 
-Note the additional output starting `Generating new Browscap build` at the end - this is the build being generated and will take some time. Assuming you have the Browscap site set up locally, you should see the new updated version number displayed on your local copy of the Browscap site.
-
-Also note that we *highly* recommend using PHP 7.1 or above (preferably PHP 7.2), with [xdebug disabled](https://getcomposer.org/xdebug) to run composer install for performance.
+Note the additional output starting `Generating new Browscap build` at the end - this is the build being generated and will take some time. Assuming you have the Browscap site set up locally, you should see the new updated version number displayed on your local copy of the Browscap site. Also note that we *highly* recommend using the latest version of PHP, with xdebug disabled to run composer install for performance.
 
 ### Deploy to Browscap.org
 
