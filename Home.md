@@ -13,6 +13,7 @@ The combination of functions built into web scripting languages like [PHP](http:
 * [[Resource: User Agents Database]]
 * [[Resource: Platforms Database]]
 * [[Resource: Engines Database]]
+* [[Resource: Device Database]]
 * [[Public Release Procedure]]
 * [[Unit & Integration Testing|Testing]]
 * [[Maintainers]]
