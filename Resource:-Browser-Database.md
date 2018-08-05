@@ -1,6 +1,6 @@
 # Rendering Browser Expansion
 
-The browser database is designed to reduce repetition within the [[User Agent files|Resource: User Agents Database]]. When running a build, the engine "expansion" takes place. Unlike the [[Platform Expansion|Resource: Platforms Database]] there is no replacement of any placeholders.
+The browser database is designed to reduce repetition within the [[User Agent files|Resource: User Agents Database]]. When running a build, the browser "expansion" takes place. Unlike the [[Platform Expansion|Resource: Platforms Database]] there is no replacement of any placeholders.
 
 For example, if you had the following browser database:
 
