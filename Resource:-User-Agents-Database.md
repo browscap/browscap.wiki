@@ -96,13 +96,15 @@ MinorVer="5"
 
 ### User Agent objects
 
-Each user agent object (contained in the `userAgents` array described above) can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties. The `platform` and the `engine` properties are optional and linked to the entries in their files. If defined these linked properties are default definitions for the platform or the engine and could be overwritten in the children sections.
+Each user agent object (contained in the `userAgents` array described above) can be a very simple object consisting of a user agent match string (or simple identifier, which can be used as a tree identifier) and a set of properties. The `platform`, `engine`, `device` and `browser` properties are optional and linked to the entries in their files. If defined these linked properties are default definitions and could be overwritten in the children sections.
 
 ```json
 {
   "userAgent": "Foo\/1.* Bar\/10.*",
   "platform": "PlatformX",
   "engine": "EngineY",
+  "device": "DeviceA",
+  "browser": "BrowserB",
   "properties": {
     "Parent": "DefaultProperties",
     "Comment": "Foo Bar browser",
@@ -158,7 +160,10 @@ If a browser has more than one version of useragent (independent from version an
 }
 ```
 
-A Child definition may include its own properties Array. This should only used for properties which differs for that specific Child from its UserAgent Parent. If a Child definition has a different rendering engine, a Child section can have a `engine` property.
+A Child definition may include its own properties Array. This should only used for properties which differs for that specific Child from its UserAgent Parent.
+
+If a Child definition has a different rendering engine, a Child section can have a `engine` property.
+If a Child definition has a different browser, a Child section can have a `browser` property.
 
 ### Platform Expansion
 
@@ -186,6 +191,35 @@ This user agent will now render *four* times, each with a different platform spe
 
 Platforms can be found in the [Resource: Platforms Database] file.
 
+### Device Expansion
+
+This allows you to easily specify that a browser appears on many devices easily. This is done by adding a `children` definition, with a match with a `#DEVICE#` tag and a `devices` array, e.g.:
+
+```json
+{
+  "userAgent": "FooBarBrowser",
+  "properties": {
+    "Parent": "DefaultProperties",
+    "Comment": "Foo Bar browser",
+    "Version": "1.0",
+    "MajorVer": "1",
+    "MinorVer": "0",
+    "Tables": "true"
+  },
+  "children": {
+    "match": "Foo\/1.* Bar\/10. (#DEVICE#)",
+    "devices": [
+      "Pixel 2": "Google Pixel 2",
+      "Pixel 2 XL": "Google Pixel 2 XL"
+    ]
+  }
+}
+```
+
+This user agent will now render *two* times, each with a different device specification. Version expansion can also be used in the `children.match` string by using the `#MAJORVER#` and `#MINORVER#` tags.
+
+Devices can be found in the [Resource: Device Database] file.
+
 ## Schema Reference
 
 ### Division object reference
@@ -201,6 +235,8 @@ Platforms can be found in the [Resource: Platforms Database] file.
 * **userAgent**: Identifier, or User Agent match
 * **platform**: (optional) an Platform Name which is used as default for the User Agent
 * **engine**: (optional) an Engine Name which is used for the User Agent
+* **device**: (optional) an Device Name which is used for the User Agent
+* **browser**: (optional) an Browser Name which is used for the User Agent
 * **properties**: Array of properties
 * **children**: Array of Children objects
 
@@ -209,13 +245,16 @@ Platforms can be found in the [Resource: Platforms Database] file.
 * **match**: User Agent match
 * **properties**: (optional) Array of properties
 * **engine**: (optional) an Engine Name which is used for the User Agent
+* **browser**: (optional) an Browser Name which is used for the User Agent
 * **platforms**: (optional) Enables platform expansion for the specified platforms
+* **devices**: (optional) Enables device expansion for the specified devices
 
 ### Tags reference
 
 * **#MAJORVER#**: the major version number
 * **#MINORVER#**: the minor version number
 * **#PLATFORM#**: the platform UA match string
+* **#DEVICE#**: the device UA match string
 
 ### Properties reference
 
