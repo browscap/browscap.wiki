@@ -208,10 +208,10 @@ This allows you to easily specify that a browser appears on many devices easily.
   },
   "children": {
     "match": "Foo\/1.* Bar\/10. (#DEVICE#)",
-    "devices": [
+    "devices": {
       "Pixel 2": "Google Pixel 2",
       "Pixel 2 XL": "Google Pixel 2 XL"
-    ]
+    }
   }
 }
 ```
