@@ -8,7 +8,7 @@ Generate changelog notes for the tag and release notes using [changelog_generato
 Create & push a signed tag for the release, e.g.:
 
 ```bash
-$ git push
+$ git pull
 $ git tag -s 6.0.29
 $ git push origin 6.0.29
 ```
