@@ -54,7 +54,6 @@ Browscap can be used in Splunk - see [here](https://robertlabrie.wordpress.com/2
 
 # Java
 * https://github.com/blueconic/browscap-java
-* https://github.com/ankushs92/Browscap4j
 * https://github.com/tachtler/browscap4jFileReader
 
 # Go
