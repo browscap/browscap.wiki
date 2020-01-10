@@ -12,7 +12,7 @@ This specification has not been fully verified against current implementations.
 
 # Algorithm
 
-Took look up a browser by user agent requires a list of one or more [patterns](https://github.com/browscap/browscap/wiki/Specification:-Patterns).
+To look up a browser by user agent requires a list of one or more [patterns](https://github.com/browscap/browscap/wiki/Specification:-Patterns).
 
 The user agent should be tested against all patterns to produce a list of matching patterns.
 
