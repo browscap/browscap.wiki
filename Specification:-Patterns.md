@@ -73,4 +73,4 @@ Conversion to regex is not a strict requirement but by convention is the default
 
 Performance with regex may vary especially between different implementations. It's a common assumption that regex will compile the pattern to something very optimal and the same as glob which is theoretically possible but in practice this is not so. Regex implementations should be used as a default for reference implementations but performance should be determined by benchmarks that consider both compile and match time for patterns.
 
-To give an example of this, indexOf by one test is 50 times faster than a regex (precompiled/instantiated so only spending measured time on matching) that does the equivalent.
+To give an example of this, indexOf by one test is 50 times faster than a regex (precompiled/instantiated so only spending measured time on matching) that does the equivalent. If in doubt do the science, implement it, run it, time it.
