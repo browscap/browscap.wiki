@@ -73,4 +73,6 @@ Conversion to regex is not a strict requirement but by convention is the default
 
 Performance with regex may vary especially between different implementations. It's a common assumption that regex will compile the pattern to something very optimal and the same as glob which is theoretically possible but in practice this is not so. Regex implementations should be used as a default for reference implementations but performance should be determined by benchmarks that consider both compile and match time for patterns.
 
+The difference between regex implementations can be extreme. For example, in PHP testing `0000000000000000000000000000000000001` against `/^(0+)+$/` is fast but run the same in the console of chrome and after several minutes you'll need to kill the process.
+
 To give an example of this, indexOf by one test is 50 times faster than a regex (precompiled/instantiated so only spending measured time on matching) that does the equivalent. If in doubt do the science, implement it, run it, time it.
