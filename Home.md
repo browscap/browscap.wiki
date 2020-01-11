@@ -15,7 +15,7 @@ The combination of functions built into web scripting languages like [PHP](http:
 * [[Resource: Engines Database]]
 * [[Resource: Device Database]]
 * [[Resource: Browser Database]]
-* [[Specification: Pattern]]
+* [[Specification: Patterns]]
 * [[Specification: Lookup Algorithm]]
 * [[Public Release Procedure]]
 * [[Unit & Integration Testing|Testing]]
