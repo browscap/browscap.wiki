@@ -23,34 +23,4 @@ Once pushed, head to GitHub, and create a [new release](https://github.com/brows
 
 ### Update the version that Browscap.org offers
 
-Once happy, check out the latest [browscap/browscap-site](https://github.com/browscap/browscap-site), update the dependencies with Composer to point to the correct tag (e.g. `6.0.35` - yes we pin to the specific version in `composer.json`, not just something like `^6.0`). This will update the composer.lock with the appropriate version. When you do this, you should see something like this:
-
-```bash
-$ docker-compose run php-server composer require browscap/browscap 6.0.35
-Starting browscap-site_db_1 ... done
-Do not run Composer as root/super user! See https://getcomposer.org/root for details
-./composer.json has been updated
-Loading composer repositories with package information
-Updating dependencies (including require-dev)
-Package operations: 0 installs, 1 update, 0 removals
-  - Updating browscap/browscap (6.0.34 => 6.0.35): Downloading (100%)         
-Writing lock file
-Generating autoload files
-ocramius/package-versions:  Generating version class...
-ocramius/package-versions: ...done generating version class
-> bin/browscap-site generate-build
-Generating new Browscap build: 6000035
-  - Creating browscap build
-  - Generating metadata
-  - Updating cache
-All done
-$ 
-```
-
-Note the additional output starting `Generating new Browscap build` at the end - this is the build being generated and will take some time. Assuming you have the Browscap site set up locally, you should see the new updated version number displayed on your local copy of the Browscap site.
-
-### Deploy to Browscap.org
-
-Commit & push this change to master if you have permissions (or create a PR if not). Once the changes are merged into master, the site will automatically be deployed to Heroku (note: Heroku will wait for the successful build, and also to build the files before deploying to production).
-
-You may need to clear the [CloudFlare cache](https://www.cloudflare.com/a/overview/browscap.org).
+Eventually, Dependabot should pick up the new release, and send a new PR with the update to https://github.com/browscap/browscap-site - merge it, and Heroku will automatically deploy the new release. Note that CloudFlare cache may need to be purged, but usually this isn't a problem.
