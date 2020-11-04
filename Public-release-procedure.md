@@ -10,4 +10,8 @@ This is the procedure that needs to be carried out to update the public release 
 
 ### Update the version that Browscap.org offers
 
-Eventually, Dependabot should pick up the new release, and send a new PR with the update to https://github.com/browscap/browscap-site - merge it, and Heroku will automatically deploy the new release. Note that CloudFlare cache may need to be purged, but usually this isn't a problem.
+ * Go to the Dependabot Updates page (https://github.com/browscap/browscap-site/network/updates)
+ * Click the "last checked" link on the right of `composer.json` (it will take you to the "update logs")
+ * Click the "check for updates" button on the top right
+
+Dependabot should pick up the new release, and send a new PR with the update to https://github.com/browscap/browscap-site - merge it, and Heroku will automatically deploy the new release. Note that CloudFlare cache may need to be purged, but usually this isn't a problem.
