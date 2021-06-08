@@ -1,1 +1,0 @@
-curl 'video.ftpe1-3.fna.fbcdn.net:443'  -H 'Host: video.ftpe1-3.fna.fbcdn.net:443'  -H 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [FBAN/FBIOS;FBDV/iPhone8,2;FBMD/iPhone;FBSN/iOS;FBSV/14.4.2;FBSS/3;FBID/phone;FBLC/zh_TW;FBOP/5]'  -H 'Connection: keep-alive'  
