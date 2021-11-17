@@ -10,6 +10,8 @@ This is the procedure that needs to be carried out to update the public release 
 
 ### Update the version that Browscap.org offers
 
+Note: it can take a few minutes for Packagist to update its cache before Dependabot picks up the newly released package.
+
  * Go to the Dependabot Updates page (https://github.com/browscap/browscap-site/network/updates)
  * Click the "last checked" link on the right of `composer.json` (it will take you to the "update logs")
  * Click the "check for updates" button on the top right
