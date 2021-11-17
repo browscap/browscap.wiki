@@ -6,7 +6,7 @@ This is the procedure that needs to be carried out to update the public release 
  * Click close on the next release milestone
  * Wait for automatic release GitHub Action
  * Go to Branch settings (https://github.com/browscap/browscap/settings/branches)
- * Change default branch to `6.0.x` (since automatic releases works on bumping MINORS, we rarely bump MINOR version, only PATCH)
+ * Note: this step is not usually needed, but worth checking! Change default branch to `6.0.x` (since automatic releases works on bumping MINORS, we rarely bump MINOR version, only PATCH)
 
 ### Update the version that Browscap.org offers
 
