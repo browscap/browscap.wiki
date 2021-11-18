@@ -1,5 +1,12 @@
 This is the procedure that needs to be carried out to update the public release version on [browscap.org](http://browscap.org/).
 
+## TL;DR
+
+ * Go to Milestones (https://github.com/browscap/browscap/milestones)
+ * Click close on the next release milestone
+
+Within ~24h or so (relies on Dependabot to pick up the new release), the new release will be available on browscap.org.
+
 ## Preparing the release
 
  * Go to Milestones (https://github.com/browscap/browscap/milestones)
