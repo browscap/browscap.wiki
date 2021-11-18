@@ -7,7 +7,7 @@ This is the procedure that needs to be carried out to update the public release 
 
 At this point, [laminas/automatic-releases](https://github.com/laminas/automatic-releases/) action will perform all the necessary steps to create the new release.
 
-**Note: this step will only be needed for minor or major version releases!**
+**Note: this step will only be needed after the first minor or major version release, because we usually only bump PATCH versions!**
 
  * Go to Branch settings (https://github.com/browscap/browscap/settings/branches)
  * Change default branch to `6.0.x` (since automatic releases works on bumping MINORS, we rarely bump MINOR version, only PATCH)
