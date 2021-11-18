@@ -1,13 +1,15 @@
-This is the procedure that needs to be carried out to update the public release version on [browscap.org](http://browscap.org/).
+This is the procedure that needs to be carried out to update the public release version on [browscap.org](https://browscap.org/).
 
 ## TL;DR
 
  * Go to Milestones (https://github.com/browscap/browscap/milestones)
  * Click close on the next release milestone
 
-Within ~24h or so (relies on Dependabot to pick up the new release), the new release will be available on browscap.org.
+Within ~24h or so (relies on Dependabot to pick up the new release), the new release will be available on [browscap.org](https://browscap.org/).
 
-## Preparing the release
+## More detail...
+
+### Preparing the release
 
  * Go to Milestones (https://github.com/browscap/browscap/milestones)
  * Click close on the next release milestone
@@ -19,7 +21,7 @@ At this point, [laminas/automatic-releases](https://github.com/laminas/automatic
  * Go to Branch settings (https://github.com/browscap/browscap/settings/branches)
  * Change default branch to `6.0.x` (since automatic releases works on bumping MINORS, we rarely bump MINOR version, only PATCH)
 
-## Update the version that Browscap.org offers
+### Update the version that Browscap.org offers
 
 This is now automatic! Within ~24h, Dependabot will notice the new tagged release and update everything as necessary.
 
