@@ -20,7 +20,7 @@ Dependabot checks for dependency updates daily, and on the next check will pick 
 
 #### Force check for new tag
 
-If you want Dependabot to check before the next daily schedule, you can:
+If you want Dependabot to check _before_ the next daily schedule, you can:
 
  * Go to the Dependabot Updates page (https://github.com/browscap/browscap-site/network/updates)
  * Click the "last checked" link on the right of `composer.json` (it will take you to the "update logs")
