@@ -9,7 +9,7 @@ This package is based on [GaretJax/phpbrowscap](https://github.com/GaretJax/phpb
 **Note:** for Symfony 2 users, you can use the [browscap/BrowscapBundle](https://github.com/browscap/BrowscapBundle) which is maintained by [Joshua Estes](https://github.com/JoshuaEstes).
 
 ### Using [get_browser()](http://www.php.net/manual/en/function.get-browser.php)
-PHP actually has a built-in method of parsing the browscap.ini file. However, for this method you must manually download the correct browscap.ini (any of the PHP versions) and configure PHP for the correct directory. This might not be possible in a shared host environment, so you might need to look at a userland implementation, e.g. the [browscap/browscap-php](https://github.com/browscap/browscap-php) package.
+PHP actually has a built-in method of parsing the browscap.ini file. However, for this method you must manually download the correct browscap.ini (any of the PHP versions) and configure PHP for the correct directory. This might not be possible in a shared host environment, so you might need to look at a userland implementation, e.g. the [browscap/browscap-php](https://github.com/browscap/browscap-php) package. If you use this method, make sure you don't put the `browscap.ini` anywhere that PHP looks for and parses INI files, or you may see syntax errors.
 
 ### WordPress plugin WP SlimStat
 The WordPress plugin WP SlimStat also uses browscap.ini, but it uses a customised version of the INI files which come bundled with the plugin. Visit [getusedtoit/wp-slimstat](https://github.com/getusedtoit/wp-slimstat) for more info.
